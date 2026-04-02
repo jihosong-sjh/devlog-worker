@@ -1,0 +1,7 @@
+name = "devlog-worker"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# 매일 밤 9시(KST) = UTC 12:00에 실행
+[triggers]
+crons = ["0 12 * * *"]

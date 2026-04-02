@@ -1,0 +1,5 @@
+GITHUB_TOKEN=여기에_GitHub_Personal_Access_Token
+NOTION_API_KEY=여기에_노션_API_키
+NOTION_DEVLOG_DB_ID=여기에_노션_개발업무일지_데이터베이스_ID
+TELEGRAM_BOT_TOKEN=여기에_텔레그램_봇_토큰_(선택사항)
+TELEGRAM_CHAT_ID=여기에_텔레그램_채팅_ID_(선택사항)
